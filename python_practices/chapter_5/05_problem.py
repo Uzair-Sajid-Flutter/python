@@ -1,0 +1,15 @@
+d = {}
+
+n = input("Enter your  name:")
+a = input("Enter your lang:")
+d.update({n:a})
+n = input("Enter your name:")
+a = input("Enter your fvrt lang:")
+d.update({n:a})
+n = input("Enter your name:")
+a = input("Enter your fvrt lang:")
+d.update({n:a})
+n = input("Enter your name:")
+a = input("Enter your fvrt lang:")
+d.update({n:a})
+print(d)

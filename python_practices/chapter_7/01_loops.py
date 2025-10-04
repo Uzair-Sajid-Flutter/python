@@ -1,0 +1,10 @@
+i = 1
+
+while(i<=50):
+    print(i)
+    i =i + 1
+
+
+for i in range(1,10):
+    print(i,"uzair")
+    i +=1
